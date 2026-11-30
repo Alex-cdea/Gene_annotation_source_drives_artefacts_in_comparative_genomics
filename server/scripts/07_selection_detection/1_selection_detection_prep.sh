@@ -5,7 +5,7 @@
 THREADS=$1
 JOB_NAME=$2
 
-STEP=08_selection_detection
+STEP=07_selection_detection
 prefix="_NEW"
 
 NEW_ANNOT=yes

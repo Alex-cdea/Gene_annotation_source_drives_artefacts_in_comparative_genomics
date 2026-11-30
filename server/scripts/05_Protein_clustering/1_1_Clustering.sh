@@ -5,7 +5,7 @@
 THREADS=$1
 JOB_NAME=$2
 
-STEP=05_Protein_clustering_bis
+STEP=05_Protein_clustering
 prefix="_NEW"
 
 NEW_ANNOT=yes

@@ -17,7 +17,7 @@ multi_copy_cnt=$3
 THREADS=$4
 JOB_NAME=$5
 
-STEP=08_selection_detection
+STEP=07_selection_detection
 prefix="_NEW"
 
 

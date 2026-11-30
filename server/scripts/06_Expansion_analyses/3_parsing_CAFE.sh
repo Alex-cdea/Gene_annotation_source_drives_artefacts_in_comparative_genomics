@@ -5,7 +5,7 @@
 THREADS=$1
 JOB_NAME=$2
 
-STEP=07_expansions
+STEP=06_expansions
 prefix="_NEW"
 
 #for new_annot in yes no
@@ -152,7 +152,7 @@ do
   echo $node $increase $decrease
   if [ ! -z "$(echo $increase)" ] || [ ! -z "$(echo $decrease)" ]
   then
-    sed -i "s+Node=${node}\]+Node=${node},Increase=\{0,${increase}\},Decrease=\{-${decrease},0\}\,Increase/Decrease=-${increase}/${decrease}\]+" \
+    sed -i "s+Node=${node}\]+Node=${node},Increase=\{0,${increase}\},Decrease=\{-${decrease},0\}\,Increase/Decrease=${increase}/-${decrease}\]+" \
     $EXPANSION_DIR/cafe/$CAFE_OUT/$(basename ${TREE_FILE/.treefile/_intermediate.treefile})
   fi
 done
